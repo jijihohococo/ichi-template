@@ -62,7 +62,6 @@ class View
 
     public static function render(string $view, array $data = [])
     {
-        ob_start();
         try {
             $view = getViewPath($view);
             $path = self::getPath();
@@ -88,7 +87,6 @@ class View
             } else {
                 throw new Exception($path . $view . ' is not exist', 1);
             }
-            $html = ob_get_clean();
             if (self::$extend !== null) {
                 $extend = self::$extend;
                 $extendData = self::$extendData;
@@ -96,9 +94,7 @@ class View
                 self::$extendData = [];
                 return self::render($extend, $extendData);
             }
-            return $html;
         } catch (Exception $e) {
-            ob_end_clean();
             return showTemplateErrorPage($e->getMessage());
         }
     }
