@@ -1,6 +1,6 @@
 <?php
 
-namespace JiJiHoHoCoCo\IchiORM\UI;
+namespace JiJiHoHoCoCo\IchiTemplate\UI;
 
 class ErrorPage
 {

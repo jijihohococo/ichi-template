@@ -3,7 +3,7 @@
 use JiJiHoHoCoCo\IchiTemplate\Template\View;
 use JiJiHoHoCoCo\IchiTemplate\Component\Component;
 use JiJiHoHoCoCo\IchiTemplate\Component\ComponentSetting;
-use JiJiHoHoCoCo\IchiORM\UI\ErrorPage;
+use JiJiHoHoCoCo\IchiTemplate\UI\ErrorPage;
 
 if (!function_exists('getViewPath')) {
     function getViewPath(string $view)
