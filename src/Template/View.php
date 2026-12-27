@@ -94,7 +94,6 @@ class View
                 self::$extendData = [];
                 return self::render($extend, $extendData);
             }
-            return true;
         } catch (Exception $e) {
             return showTemplateErrorPage($e->getMessage());
         }
