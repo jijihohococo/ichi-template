@@ -38,7 +38,6 @@ use JiJiHoHoCoCo\IchiTemplate\Component\Component;
 
 class " . $createdFile . " extends Component
 {
-
 	public function __construct()
 	{
 		//
